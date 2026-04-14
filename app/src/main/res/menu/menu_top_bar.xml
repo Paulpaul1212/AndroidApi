@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+
+    <item
+        android:id="@+id/menu_logout"
+        android:title="Deconectare"
+        android:icon="@drawable/ic_menu_logout" />
+
+    <item
+        android:id="@+id/menu_logout_all"
+        android:title="Deconectare de peste tot"
+        android:icon="@drawable/ic_menu_logout_all" />
+
+</menu>

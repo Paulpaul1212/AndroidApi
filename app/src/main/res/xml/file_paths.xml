@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Fisiere locale (scan-uri salvate in filesDir) -->
+    <files-path name="scans" path="scans/"/>
+
+    <!-- Fisiere descarcate din Arhiva (salvate in cacheDir) -->
+    <cache-path name="arch_files" path="arch_files/"/>
+
+    <!-- Fallback pentru orice alt subfolder din cache -->
+    <cache-path name="cache" path="."/>
+
+    <!-- External downloads (daca folosesti Downloads/) -->
+    <external-path name="external" path="."/>
+</paths>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base app theme -->
+    <style name="Theme.EmipAndroid" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#667EEA</item>
+        <item name="colorPrimaryVariant">#764BA2</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">#667EEA</item>
+        <item name="android:statusBarColor">#F7F8FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+    </style>
+
+
+
+
+    <!-- Style for 6-digit code input fields -->
+    <style name="CodeInputStyle">
+        <item name="android:background">@drawable/bg_code_input</item>
+        <item name="android:gravity">center</item>
+        <item name="android:inputType">number</item>
+        <item name="android:maxLength">1</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#1A202C</item>
+        <item name="android:cursorVisible">true</item>
+        <item name="android:importantForAutofill">no</item>
+    </style>
+
+</resources>

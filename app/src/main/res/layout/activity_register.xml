@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F7F8FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- Brand Logo -->
+        <LinearLayout
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="96dp"
+                android:contentDescription="Logo"
+                android:src="@drawable/app_logo" />
+        </LinearLayout>
+
+        <!-- Brand Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="eMIP Arch"
+            android:textColor="#1A202C"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sistem de management a documentelor"
+            android:textSize="15sp"
+            android:textColor="#718096"
+            android:layout_marginBottom="40dp" />
+
+        <!-- Register Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="24dp"
+            android:elevation="4dp">
+
+            <!-- Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Creează cont"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#1A202C"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Înregistrează-te pentru a accesa platforma"
+                android:textSize="14sp"
+                android:textColor="#718096"
+                android:layout_marginBottom="28dp" />
+
+            <!-- Nume -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nume"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#4A5568"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/numeInput"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:hint="Introdu numele"
+                android:inputType="textPersonName"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:textColor="#1A202C"
+                android:textColorHint="#A0AEC0"
+                android:importantForAutofill="yes"
+                android:autofillHints="familyName"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Prenume -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Prenume"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#4A5568"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/prenumeInput"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:hint="Introdu prenumele"
+                android:inputType="textPersonName"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:textColor="#1A202C"
+                android:textColorHint="#A0AEC0"
+                android:importantForAutofill="yes"
+                android:autofillHints="givenName"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Email -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Adresă de email *"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#4A5568"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/emailInput"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:hint="Introdu adresa de email"
+                android:inputType="textEmailAddress"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:textColor="#1A202C"
+                android:textColorHint="#A0AEC0"
+                android:importantForAutofill="yes"
+                android:autofillHints="emailAddress"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Password -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Parolă *"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#4A5568"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/passwordInput"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:hint="Minim 8 caractere"
+                android:inputType="textPassword"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:textColor="#1A202C"
+                android:textColorHint="#A0AEC0"
+                android:importantForAutofill="yes"
+                android:autofillHints="newPassword"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Confirm Password -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Confirmă parola *"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#4A5568"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/confirmPasswordInput"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:hint="Reintrodu parola"
+                android:inputType="textPassword"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:textColor="#1A202C"
+                android:textColorHint="#A0AEC0"
+                android:importantForAutofill="yes"
+                android:autofillHints="newPassword"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Error Message -->
+            <LinearLayout
+                android:id="@+id/errorLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/bg_error"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp"
+                android:visibility="gone"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/ic_error"
+                    android:layout_marginEnd="8dp"
+                    android:contentDescription="Error" />
+
+                <TextView
+                    android:id="@+id/errorText"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="14sp"
+                    android:textColor="#C53030" />
+            </LinearLayout>
+
+            <!-- Register Button -->
+            <Button
+                android:id="@+id/registerButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Înregistrează-te"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:background="@drawable/bg_button_primary"
+                android:textAllCaps="false"
+                android:layout_marginBottom="4dp" />
+
+            <!-- Loading -->
+            <ProgressBar
+                android:id="@+id/registerProgress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone"
+                android:indeterminateTint="#667EEA" />
+
+            <!-- Footer link -->
+            <TextView
+                android:id="@+id/loginLink"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:text="Ai deja cont? Autentifică-te"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#667EEA"
+                android:padding="8dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

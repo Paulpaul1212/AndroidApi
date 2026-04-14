@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs sed:*)",
+      "Bash(cp -r \"c:/Users/paulm/AndroidStudioProjects/eMIPAndroid/app/src/androidTest/java/com/example/emipandroid/.\" \"c:/Users/paulm/AndroidStudioProjects/eMIPAndroid/app/src/androidTest/java/arch/emip/ro/\")",
+      "Bash(cp -r \"c:/Users/paulm/AndroidStudioProjects/eMIPAndroid/app/src/test/java/com/example/emipandroid/.\" \"c:/Users/paulm/AndroidStudioProjects/eMIPAndroid/app/src/test/java/arch/emip/ro/\")"
+    ]
+  }
+}
